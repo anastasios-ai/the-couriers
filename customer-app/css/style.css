@@ -1,0 +1,79 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Βασικά */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  height: 100vh;
+}
+
+/* Κεντρικό layout */
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Αριστερό panel */
+.left-panel {
+  width: 50%;
+  background-color: #0057B8;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo h1 {
+  font-size: 48px;
+}
+
+/* Δεξί panel */
+.right-panel {
+  width: 50%;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ΦΟΡΜΑ — ΚΑΘΕΤΑ */
+.login-form {
+  width: 320px;
+  display: flex;
+  flex-direction: column;   /* ⬅⬅ ΤΟ ΣΗΜΑΝΤΙΚΟ */
+}
+
+.login-form h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.login-form label {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.login-form input {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.login-form button {
+  margin-top: 10px;
+  padding: 12px;
+  background-color: #0057B8;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.login-form button:hover {
+  background-color: #003f8a;
+}
